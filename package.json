@@ -1,0 +1,15 @@
+{
+  "name": "friend-decision-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^41.0.0"
+  }
+}

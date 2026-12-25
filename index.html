@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>의사결정 실험</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><h1>의사결정 실험</h1></header>
+
+    <section id="consent-screen" class="panel">
+      <h2>참여 안내</h2>
+      <p>이 실험은 선택과 판단 이유를 연구하기 위한 것입니다. 참여는 자발적이며, 언제든 중단할 수 있습니다.</p>
+      <p>이름, 이메일, 전화번호 등 직접 식별정보는 입력하지 않습니다. 응답은 연구 목적으로만 사용됩니다.</p>
+      <label class="consent">
+        <input id="consent-check" type="checkbox">
+        안내를 읽었으며 자발적으로 참여하는 데 동의합니다.
+      </label>
+      <button id="begin-button" disabled>실험 시작</button>
+    </section>
+
+    <section id="experiment-screen" class="panel hidden" aria-live="polite">
+      <p id="progress" class="muted"></p>
+      <h2 id="question"></h2>
+      <div id="choices" class="choices"></div>
+    </section>
+
+    <section id="complete-screen" class="panel hidden">
+      <h2>응답이 저장되었습니다.</h2>
+      <p>참여해 주셔서 감사합니다.</p>
+    </section>
+
+    <section id="error-screen" class="panel hidden">
+      <h2>응답을 저장하지 못했습니다.</h2>
+      <p id="error-message">네트워크 연결을 확인해 주세요.</p>
+      <button id="retry-button">다시 제출</button>
+    </section>
+  </main>
+  <script src="/script.js" defer></script>
+</body>
+</html>
